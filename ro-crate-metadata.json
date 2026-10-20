@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-09-11T08:32:55.561932",
+            "datePublished": "2026-10-20T23:52:49.472360",
             "hasPart": [
                 {
                     "@id": "MAG-Genome-Annotation-Parallel.ga"
@@ -68,6 +68,9 @@
                 },
                 {
                     "@id": "https://orcid.org/0009-0004-0382-2023"
+                },
+                {
+                    "@id": "https://github.com/usegalaxy-eu/FAIRyMAGs"
                 }
             ],
             "name": "mag-genome-annotation-parallel/main",
@@ -75,7 +78,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/mag-genome-annotation-parallel",
-            "version": "0.5"
+            "version": "0.6"
         },
         {
             "@id": "#galaxy",
@@ -98,6 +101,11 @@
             "@id": "https://orcid.org/0009-0004-0382-2023",
             "@type": "Person",
             "name": "Santino Faack"
+        },
+        {
+            "@id": "https://github.com/usegalaxy-eu/FAIRyMAGs",
+            "@type": "Organization",
+            "name": "FAIRyMAGs consortium"
         },
         {
             "@id": "README.md",
