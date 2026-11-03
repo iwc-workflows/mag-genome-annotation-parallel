@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-10-20T23:52:49.472360",
+            "datePublished": "2026-11-03T10:58:57.276874",
             "hasPart": [
                 {
                     "@id": "MAG-Genome-Annotation-Parallel.ga"
@@ -78,7 +78,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/mag-genome-annotation-parallel",
-            "version": "0.6"
+            "version": "0.7"
         },
         {
             "@id": "#galaxy",
